@@ -1,1 +1,1 @@
-¡Bienvenido/a a la wiki de gestorsupremo!
+¡Bienvenido/a a la wiki de Gestor Supremo!
